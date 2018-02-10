@@ -1,4 +1,4 @@
-# Map Commands File
+# Data Commands File
 
 The commands data file (`./game/data(.new)/commands.json`) contains a list of all commands available to the player, default modifiers for each command and a description.
 
