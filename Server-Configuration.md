@@ -74,8 +74,11 @@ The default config file will look something like this.
 ### Game Configuration
 
 * `game.logout_timer`: This is the amount of time in ms (1000ms per second) from the client disconnects, til there character is logged out from the game.
-* `game.spawn`:
-* `game.defaultStats`: 
-* `game.timers`: 
-* `game.playerCooldowns`: 
+* `game.defaultStats`: This is the default stats any new character starts with. 
+* `game.timers`: This array contains any global game timers. Each object consists of the follow:
+    * `name`: The name of the timer. You will need to define it in the `onTimer` method, in the `./game/game.js` file. 
+    * `enabled`: Whether the timer is enabled or not.
+    * `interval`: How often (in ms) the timer should trigger.
+    * **Important note**: timers do not run when created. They will run first time after the first interval period.
+* `game.playerCooldowns`: These are the cooldown times for actions and related, for each character. The times are in seconds.
 
