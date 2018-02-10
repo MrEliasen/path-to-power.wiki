@@ -23,11 +23,6 @@ The default config file will look something like this.
     },
     "game": {
         "logout_timer": 5000,
-        "spawn" : {
-            "map": "",
-            "x": 1,
-            "y": 1
-        },
         "defaultStats": {
             "health_max": 100,
             "money": 300,
@@ -47,7 +42,6 @@ The default config file will look something like this.
         ],
         "playerCooldowns":  {
             "move": 0.3,
-            "skills": 2.0,
             "attack": 2.0,
             "aim": 1.0,
             "chat": 1.0,
