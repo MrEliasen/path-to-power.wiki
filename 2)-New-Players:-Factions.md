@@ -1,4 +1,4 @@
-# Manual: Faction
+# Game Manual: Faction
 
 You can create a faction whenever you wish (at the time of writing) and invite other players to it.
 
