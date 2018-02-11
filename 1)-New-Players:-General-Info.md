@@ -1,4 +1,4 @@
-# Manual : General Information
+# Game Manual : General Information
 
 Path To Power is a primarily PvP game, with PvE elements. You start out as a nobody, and via selling drugs, killing NPCs and fighting players, you will gain reputation (EXP) which unlocks more things to buy and do.
 
