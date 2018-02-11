@@ -1,4 +1,4 @@
-# Manual: Movement
+# Game Manual: Movement
 
 Movement in game is done with the arrow keys. Each map consist of X by Y (default 30 x 30) positions you can move to.
 
