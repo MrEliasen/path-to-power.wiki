@@ -1,4 +1,4 @@
-# Manual: Combat
+# Game Manual: Combat
 
 You can attack any player and any NPC in the game, whenever you wish, so long they are in the same location (eg. North 25 / East 7) as you.
 
