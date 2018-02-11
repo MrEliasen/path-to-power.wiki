@@ -1,5 +1,0 @@
-[General Info](https://github.com/MrEliasen/path-to-power/wiki/1\)-Manual:-General-Info)   
-[Factions](https://github.com/MrEliasen/path-to-power/wiki/2\)-Manual:-Factions)   
-[Movement](https://github.com/MrEliasen/path-to-power/wiki/3\)-Manual:-Movement)   
-[Interaction-Commands](https://github.com/MrEliasen/path-to-power/wiki/4\)-Manual:-Interaction-Commands)   
-[Combat](https://github.com/MrEliasen/path-to-power/wiki/5\)-Manual:-Combat)
