@@ -1,4 +1,4 @@
-# Server: Config File
+# Server: Configuration
 
 The `config.json` file generated first time you run the server, is where you specify most of the general logic for the server and game.
 
