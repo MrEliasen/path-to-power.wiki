@@ -1,4 +1,4 @@
-# Manual: Interaction/Commands
+# Game Manual: Interaction/Commands
 
 ## Commands
 
