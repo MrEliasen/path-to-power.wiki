@@ -2,7 +2,7 @@
 
 This wiki contains additional information on how to modify and expand on the PTP server and client.
 
-## New Players 
+## New Players (How To Play)  
 
 If you are a new player to Path To Power, these short guides will show you how to play the game.
 
